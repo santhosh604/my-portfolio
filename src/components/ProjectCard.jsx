@@ -29,7 +29,7 @@ export default function ProjectCard() {
         <div className="flex flex-row flex-wrap lg:flex-nowrap gap-10">
           {projects.map((each) => {
             return (
-                <motion.div initial={{opacity: 0, y: 30}} animate={{opacity: 1, y: 0}} transition={{duration: 0.7}} 
+                <motion.div initial={{opacity: 0, y: 100}} whileInView={{opacity: 1, y: 0}} viewport={{once: true, amount: 0.3}} transition={{duration: 0.8}} 
                   className="p-4 flex flex-col gap-4 border-2 backdrop-blur-xl hover:border-blue-400/50 hover:-translate-y-2 translate-all duration-300 border-white/10 shadow-2xl hover:shadow-4xl rounded-2xl bg-white/4" key={each.id}>
                   <h1 className="text-2xl font-semibold font-sora text-blue-200">{each.title}</h1> <hr className="text-blue-200 "/>
                   <h2 className="text-lg font-semibold font-sora text-gray-400">{each.description}</h2>

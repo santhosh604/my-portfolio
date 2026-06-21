@@ -33,7 +33,7 @@ const Navbar= () => {
 
   return (
     <>
-      <motion.nav initial={{opacity: 0, y: -10}} animate={{opacity: 1, y: 0}} transition={{duration: 0.8}} 
+      <motion.nav initial={{opacity: 0, y: -20}} whileInView={{opacity: 1, y: 0}} viewport={{once: true, amount: 0.3}} transition={{duration: 0.8}} 
         className="hidden md:flex fixed top-4 md:left-10 md:right-19 lg:left-25 lg:right-25 w-auto z-50 border border-gray-500 rounded-4xl shadow-xl h-16 bg-slate-900/20 backdrop-blur-sm items-center justify-between md:px-10 lg:px-20">
         <a href="/home" className="hover:text-amber-300 cursor-pointer hover:scale-95 text-gray-100 font-medium font-sans md:text-xl lg:text-2xl text-shadow-lg/20 px-4 py-1 rounded-4xl " >Santhu.dev</a>
         <div className=' *:hover:text-amber-300 *:text-shadow-lg/30 text-stone-50 flex md:gap-5 lg:gap-10'>

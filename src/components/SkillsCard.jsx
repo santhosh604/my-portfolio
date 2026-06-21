@@ -39,7 +39,7 @@ export default function SkillsCard({type}) {
     const skills = AllSkills.filter((skill) => skill.type === type);
     return (
         <>
-          <motion.div initial={{opacity: 0, y: -20}} animate={{opacity: 1, y: 0}} transition={{duration: 0.8}}>        
+          <motion.div initial={{opacity: 0, y: 100}} whileInView={{opacity: 1, y: 0}} viewport={{once: true, amount: 0.3}} transition={{duration: 0.8}}>        
             <h1 className="text-2xl font-semibold font-sora text-blue-200">{type}</h1>
             <hr className="text-blue-400 mt-2 mb-3"/>
             {skills.map((each) => {
