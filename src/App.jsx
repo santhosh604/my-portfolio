@@ -1,14 +1,14 @@
-import React from 'react'
-import Navbar from './components/Navbar.jsx'
-import AllPages from './Pages/AllPages.jsx'
+import React from "react";
+import Navbar from "./components/Navbar.jsx";
+import AllPages from "./Pages/AllPages.jsx";
 
 const App = () => {
   return (
-    <div className='m-h-screen pt-25 bg-gradient-to-b from-slate-700 via-slate-900 to-slate-950'>
+    <div className="pt-25 relative min-h-screen bg-[#0B0F1A] overflow-hidden">
       <Navbar />
-      <AllPages />  
+      <AllPages />
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;
